@@ -21,3 +21,13 @@ Contacts + Website (contacts admin side) + Team + About + trivial pages
 ## Team 06
 Smart Timetable
 <br>**Members**: Vignesh, Aishani, Shreya -- TBD
+
+## Contacts -
+* Vignesh - +91 80732 30137
+* Aishani - +91 82399 45819
+* Shreya  - +91 91571 10993
+* Ragini  - +91 78876 18447
+* Pranjali - +91 90762 27668
+* Pawaneet - +91 79731 71211
+* Divya - +91 95993 40259
+* Vishnu - +91 75789 68856
