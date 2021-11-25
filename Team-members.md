@@ -22,7 +22,7 @@ Contacts + Website (contacts admin side) + Team + About + trivial pages
 Smart Timetable
 <br>**Members**: Vignesh, Aishani, Shreya -- TBD
 
-## Contacts -
+## Contacts
 * Vignesh - +91 80732 30137
 * Aishani - +91 82399 45819
 * Shreya  - +91 91571 10993
