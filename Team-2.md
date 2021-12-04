@@ -9,3 +9,12 @@
 5. bus timing
 6. ferry timing
 7. cable car timing
+
+TASK 1 : emailing (https://github.com/bradtraversy/nodecontactform/blob/master/app.js) 
+                   -> make filling all boxes compulsory (done)
+                   -> stop resend when reloading (message pops up)
+                   -> before sending ask (done)
+                   -> ensure valid email id (done)
+                   -> email sent confirmation popup 
+
+TASK 2 : login 
