@@ -17,4 +17,6 @@ TASK 1 : emailing (https://github.com/bradtraversy/nodecontactform/blob/master/a
                    -> ensure valid email id (done)
                    -> email sent confirmation popup 
 
-TASK 2 : login 
+TASK 2 : outlook login -> using passport
+                       -> 
+      
