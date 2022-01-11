@@ -1,23 +1,26 @@
-### Team1: 
+### Team 1: 
     Auth, Splash Screen, QR code
     QR : https://github.com/swciitg/iitg_scanner
     
-### Team2: 
+### Team 2: 
     Updates ..? Till now Web updates
 
-### Team3: 
+### Team 3: 
     Ragini & Divya, timings
 
-### Team4: 
+### Team 4: 
     IP Settings left, Blog UI left
-    https://github.com/swciitg/OneStop_1.5.1/tree/master/app/src/main/java/com/swc/onestop/Internet_settings
-    Deadline:    15th JAN
     Pawaneet
+    
+    Blog feed -- done. 1 issue remains.
+    Issue: _feed not initialized -> Upload to GitHub (needs resolving)
+    Link: https://github.com/swciitg/OneStop_1.5.1/blob/master/app/src/main/java/com/swc/onestop/Internet_settings/IPSettings.java
+    Deadline: 15 January 2022
 
-### Team5:
+### Team 5:
     Pranjali
 
-### Team6: 
+### Team 6: 
     Completed 85%
 
 ## MEET 1:
