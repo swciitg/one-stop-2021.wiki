@@ -1,6 +1,14 @@
-Team1: UI Deadline
+# Team1: 
+   AUTH, SPLASH SCREEN, QR CODE
+   QR : https://github.com/swciitg/iitg_scanner
+    
 Team2: Updates ..? Till nowWeb 
-Team3: Rag & Divya, timinigs
+
+Team3: Rag & Divya, timings
+
 Team4: IP Settings left, Blog UI left
+    Pawaneet
+
 Team5: Pranjali
+
 Team6: Completed 85%
