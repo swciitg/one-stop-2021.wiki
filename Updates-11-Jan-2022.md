@@ -1,7 +1,8 @@
 ### Team 1: 
     Auth, Splash Screen, QR code
     QR : https://github.com/swciitg/iitg_scanner
-    
+    Deadline: 15th Jan 2022    
+
 ### Team 2: 
     Updates ..? Till now Web updates
 
@@ -23,13 +24,14 @@
     Deadline: 14th jan 2022
 
 ### Team 6: 
-    Completed 85%
+    Completed 85% Smart Timetable
+    Deadline: 15th Jan 2022      
 
 ## MEET 1:
-  VIGNESH, AISHANI, SHREYA, VISHNU
+  VIGNESH, AISHANI, SHREYA, VISHNU (Done)
 
 ## MEET 2:
-  PAWANEET
+  PAWANEET (Done)
 
 ## MEET 3:
-  PRANJALI , RAGINI, DIVYA
+  PRANJALI , RAGINI, DIVYA (Done)
