@@ -8,7 +8,8 @@
 ### Team3: 
     Ragini & Divya, timings
 
-### Team4: IP Settings left, Blog UI left
+### Team4: 
+    IP Settings left, Blog UI left
     Pawaneet
 
 ### Team5:
