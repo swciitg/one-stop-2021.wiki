@@ -1,9 +1,9 @@
 ### Team1: 
-    AUTH, SPLASH SCREEN, QR CODE
+    Auth, Splash Screen, QR code
     QR : https://github.com/swciitg/iitg_scanner
     
 ### Team2: 
-    Updates ..? Till nowWeb 
+    Updates ..? Till now Web updates
 
 ### Team3: 
     Ragini & Divya, timings
@@ -18,12 +18,11 @@
 ### Team6: 
     Completed 85%
 
-
-# MEET 1:
+## MEET 1:
   VIGNESH, AISHANI, SHREYA, VISHNU
 
-# MEET 2:
+## MEET 2:
   PAWANEET
 
-# MEET 3:
+## MEET 3:
   PRANJALI , RAGINI, DIVYA
