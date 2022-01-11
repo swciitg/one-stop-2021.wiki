@@ -6,7 +6,8 @@
     Updates ..? Till now Web updates
 
 ### Team 3: 
-    Ragini & Divya, timings
+    Ragini & Divya, timings 
+    Deadline: 14th jan 2022
 
 ### Team 4: 
     IP Settings left, Blog UI left
@@ -19,6 +20,7 @@
 
 ### Team 5:
     Pranjali
+    Deadline: 14th jan 2022
 
 ### Team 6: 
     Completed 85%
