@@ -10,6 +10,8 @@
 
 ### Team4: 
     IP Settings left, Blog UI left
+    https://github.com/swciitg/OneStop_1.5.1/tree/master/app/src/main/java/com/swc/onestop/Internet_settings
+    Deadline:    15th JAN
     Pawaneet
 
 ### Team5:
