@@ -4,7 +4,7 @@
     Deadline: 15th Jan 2022    
 
 ### Team 2: 
-    Updates ..? Till now Web updates
+    New Deadline: 13th Feb 2022
 
 ### Team 3: 
     Ragini & Divya, timings 
