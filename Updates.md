@@ -4,6 +4,7 @@
     Deadline: 15th Jan 2022    
 
 ### Team 2: 
+    Env files +  Contacts Models + CSV
     New Deadline: 13th Feb 2022
 
 ### Team 3: 
